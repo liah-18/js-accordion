@@ -13,19 +13,19 @@
 .accordion-button {
   font-size: 1.25rem; /* Size of the button text */
   font-weight: bold;
-  color: black;
+  color: rgb(231, 31, 31);
   text-align: left;
   padding: 1rem 0.5rem; /* Space inside the button */
-  background-color: #eeeeee; /* Background color of the button */
-  border: 1px solid silver; /* Border around the button */
+  background-color: #fea3a3c2; /* Background color of the button */
+  border: 1px double rgb(169, 4, 4); /* Border around the button */
   cursor: pointer; /* Changes the cursor to a pointer when hovering */
   width: 100%; /* Makes the button stretch across the full width */
   margin-top: 0.5rem; /* Adds space above each button */
-  transition: all 1s ease; /* Speed of hover animation */
+  transition: all 0.5s ease; /* Speed of hover animation */
 }
 
 .accordion-button:hover {
-  background-color: silver;/* Changes the background color when hovering */
+  background-color: rgb(102, 12, 12);/* Changes the background color when hovering */
 }
 
 
@@ -34,7 +34,7 @@
 .accordion-arrow {
   display: inline-block; /* Allows arrow to behave more like a block for animation */
   margin-right: 0.5rem; /* Adds space between the arrow and text */
-  transition: all 0.3s ease; /* Speed of arrow rotation animation */
+  transition: all 2s ease; /* Speed of arrow rotation animation */
 }
 
 
@@ -50,13 +50,13 @@
 .accordion-content {
   max-height: 0; /* Starts closed with no visible height */
   overflow: hidden; /* Hides anything that extends beyond box */
-  background-color: #f7f7f7; /* Background color of the hidden/revealed content area */
-  border: 1px solid silver; /* Border around the content area */
+  background-color: #fa5a8285; /* Background color of the hidden/revealed content area */
+  border: 1px solid rgb(0, 0, 0); /* Border around the content area */
   border-top: none; /* Removes top border so it connects more cleanly */
   padding: 0 1rem; /* Left and right padding when closed */
   border-bottom-left-radius: 1rem; /* Rounds the bottom corners */
   border-bottom-right-radius: 1rem; /* Rounds the bottom corners */
-  transition: all 0.5s ease; /* Speed of open/close animation */
+  transition: all 1s ease; /* Speed of open/close animation */
 }
 
 
@@ -78,7 +78,7 @@
 /* Basic page styles
 ----------------------------------*/
 body {
-  background-color: cornsilk; /* Background color for the whole page */
+  background-color: rgba(255, 0, 102, 0.225); /* Background color for the whole page */
   font-family: Verdana, Geneva, Tahoma, sans-serif;
 }
 
@@ -93,6 +93,7 @@ body {
 
 header h1 {
   font-size: 1.75rem;
+  color: #fe2a4a;
 }
 
 header h2 {
